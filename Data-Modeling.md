@@ -18,12 +18,14 @@
 * Though the initial creation of the data model is labor-intensive and time-consuming, in the long run, it makes your IT infrastructure upgraded and maintenance cheaper and faster.
 
 ### Types of data models
-* **Conceptual**
+**Conceptual**
 * The main aim of this model is to establish the entities, their attributes, and their relationships. In this Data modeling level, there is hardly any detail available of the actual Database structure.
 
-* **Logical**
+**Logical**
 * Logical data models add further information to the conceptual model elements. It defines the structure of the data elements and set the relationships between them.
 
-* **Physical**
+**Physical**
 * A Physical Data Model describes the database-specific implementation of the data model. It offers an abstraction of the database and helps generate the schema. This is because of the richness of meta-data offered by a Physical Data Model.
 
+
+_Source_: https://www.guru99.com/data-modelling-conceptual-logical.html
