@@ -6,8 +6,8 @@
 ### Example
 * This example shows a middleware function mounted on the /user/:id path. The function is executed for any type of HTTP request on the /user/:id path.
 
-`app.use('/user/:id', function (req, res, next) {
-  console.log('Request Type:', req.method)
-  next()
-})`
+`app.use('/user/:id', function (req, res, next) {`
+  `console.log('Request Type:', req.method)`
+  `next()`
+`})`
 
