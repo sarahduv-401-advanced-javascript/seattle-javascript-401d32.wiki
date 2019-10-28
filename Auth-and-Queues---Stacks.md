@@ -1,6 +1,6 @@
 # Auth and Queues + Stacks
 
-## Queues and Sacks
+## Queues and Stacks
 
 ### Abstract Data Structures
 - What is an Abstract Data Structure?
