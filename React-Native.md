@@ -14,3 +14,4 @@
 - Native Updates = Fastlane
 - Continuous Integration = Bitrise/CircleCI
 
+Source: https://medium.com/react-native-training/understanding-react-native-deployments-6e54157920b7
